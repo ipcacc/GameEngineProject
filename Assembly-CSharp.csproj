@@ -61,6 +61,10 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Script\Perlin Noise.cs" />
+    <Compile Include="Assets\Script\Inventory.cs" />
+    <Compile Include="Assets\Script\Player.cs" />
+    <Compile Include="Assets\Script\Block.cs" />
+    <Compile Include="Assets\Script\Plater Mine.cs" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">
